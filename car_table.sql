@@ -1,0 +1,8 @@
+CREATE TABLE cars (
+    car_id INT AUTO_INCREMENT PRIMARY KEY,
+    brand VARCHAR(50) NOT NULL,
+    model VARCHAR(50) NOT NULL,
+    year INT,
+    daily_rate DECIMAL(10,2) NOT NULL,
+    status ENUM('AVAILABLE','RENTED','MAINTENANCE') DEFAULT 'AVAILABLE'
+);
